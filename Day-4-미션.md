@@ -55,3 +55,8 @@ private void showLogInfo(String message){
 ```
 
 ## 2. 자신의 언어로 SOLID 정리하기
+👍 SRP(Single Responsibility Principle) : 하나의 클래스는 단 하나의 책임만을 가져야 한다.
+👍 OCP(Open-Closed Principle) : 확장에는 열려있고 수정에는 닫혀있어야 한다.
+👍 LSP(Liskov Substitution Principle) : 부모 클래스를 자식 클래스로 바꿀 수 있어야 한다.
+👍 ISP(Interface Segregation Principle) : 필요한 인터페이스만 제공해야 한다.
+👍 DIP(Dependency Inversion Principle) : 구현 클래스말고 인터페이스에 의존해야 한다.
